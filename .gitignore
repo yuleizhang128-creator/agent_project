@@ -1,0 +1,36 @@
+# 环境变量（包含 API Key，绝对不能提交）
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# RAG 索引（自动生成，不需要提交）
+.rag_index/
+
+# 运行输出（自动生成）
+result.txt
+python_features_summary.txt
+深度学习简介.txt
+深度学习简介.md
+agent_summary_2025.md
+AI_2024_summary.md
+AI_2024_summary.txt
+
+# Gradio
+.gradio/
+
+# LangSmith
+.langsmith/
+
+# OS
+.DS_Store
+Thumbs.db
